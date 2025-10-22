@@ -873,6 +873,8 @@ local function populate_server_list()
     end)
 end
 
+--purpose: polls servers to check if they are online and returns a status to the list
+--usage: automatically runs on a loop
 local function check_servers()
     return async(function ()
         for server,status in next,servers do 
